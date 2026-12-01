@@ -1,0 +1,29 @@
+{
+  "name": "web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css}\"",
+    "start": "next start",
+    "start:dev": "next dev",
+    "lint": "oxlint --type-aware src/"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "oxlint": "^1.58.0",
+    "oxlint-tsgolint": "^7.0.2001",
+    "prettier": "^3.4.2",
+    "tailwindcss": "4.3.3",
+    "typescript": "catalog:"
+  },
+  "packageManager": "pnpm@12.25.1"
+}
