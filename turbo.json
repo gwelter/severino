@@ -1,0 +1,105 @@
+{
+    "$schema": "https://turborepo.dev/schema.json",
+    "ui": "tui",
+    "tasks": {
+        "build": {
+            "dependsOn": [
+                "^build"
+            ],
+            "inputs": [
+                "$TURBO_DEFAULT$",
+                ".env*"
+            ],
+            "outputs": [
+                ".next/**",
+                "!.next/cache/**",
+                "!.next/dev/**",
+                "dist/**",
+                "*.tsbuildinfo"
+            ]
+        },
+        "lint": {
+            "dependsOn": [
+                "^build"
+            ]
+        },
+        "format": {
+            "cache": false
+        },
+        "test": {
+            "dependsOn": [
+                "^build"
+            ]
+        },
+        "test:cov": {
+            "dependsOn": [
+                "^build"
+            ],
+            "outputs": [
+                "coverage/**"
+            ]
+        },
+        "test:e2e": {
+            "dependsOn": [
+                "^build"
+            ],
+            "cache": false
+        },
+        "test:watch": {
+            "dependsOn": [
+                "^build"
+            ],
+            "cache": false,
+            "persistent": true,
+            "interactive": true
+        },
+        "test:debug": {
+            "dependsOn": [
+                "^build"
+            ],
+            "cache": false,
+            "persistent": true,
+            "interactive": true
+        },
+        "start": {
+            "dependsOn": [
+                "build"
+            ],
+            "cache": false,
+            "persistent": true,
+            "passThroughEnv": [
+                "PORT"
+            ]
+        },
+        "start:dev": {
+            "dependsOn": [
+                "^build"
+            ],
+            "cache": false,
+            "persistent": true,
+            "passThroughEnv": [
+                "PORT"
+            ]
+        },
+        "start:debug": {
+            "dependsOn": [
+                "^build"
+            ],
+            "cache": false,
+            "persistent": true,
+            "passThroughEnv": [
+                "PORT"
+            ]
+        },
+        "start:prod": {
+            "dependsOn": [
+                "build"
+            ],
+            "cache": false,
+            "persistent": true,
+            "passThroughEnv": [
+                "PORT"
+            ]
+        }
+    }
+}
