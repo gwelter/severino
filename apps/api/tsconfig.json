@@ -13,6 +13,7 @@
     "sourceMap": true,
     "outDir": "./dist",
     "rootDir": ".",
+    "noPropertyAccessFromIndexSignature": true,
     "strictPropertyInitialization": false,
     "types": ["vitest/globals", "node"]
   }

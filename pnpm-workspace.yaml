@@ -3,6 +3,21 @@ packages:
   - 'packages/*'
 
 catalog:
+  '@types/node': ^24.0.0
+  oxlint: ^1.58.0
+  oxlint-tsgolint: ^7.0.2001
+  prettier: ^3.4.2
   typescript: 6.0.3
 
 injectWorkspacePackages: true
+
+# Reject versions published less than 24 hours ago
+minimumReleaseAge: 1440
+# Fail when a dependency wants to run an unapproved build script
+strictDepBuilds: true
+# Only direct dependencies may come from git or tarball URLs
+blockExoticSubdeps: true
+# Fail when a package loses trust evidence (e.g. provenance) it had before
+trustPolicy: no-downgrade
+
+engineStrict: true

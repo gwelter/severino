@@ -24,6 +24,10 @@
         "lint": {
             "dependsOn": [
                 "^build"
+            ],
+            "inputs": [
+                "$TURBO_DEFAULT$",
+                "$TURBO_ROOT$/.oxlintrc.json"
             ]
         },
         "format": {

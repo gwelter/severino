@@ -1,2 +1,22 @@
+# dependencies
 node_modules
+
+# turborepo
 .turbo
+
+# env files and secrets
+.env*
+!.env.example
+*.pem
+*.key
+
+# build and test output
+coverage
+*.tsbuildinfo
+
+# logs
+logs
+*.log
+
+# OS
+.DS_Store

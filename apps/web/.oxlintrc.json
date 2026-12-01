@@ -1,9 +1,8 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "extends": ["../../.oxlintrc.json"],
   "plugins": ["typescript", "unicorn", "oxc", "react", "jsx-a11y", "nextjs"],
   "rules": {
-    "typescript/no-explicit-any": "off",
-    "typescript/no-floating-promises": "error",
     "react/rules-of-hooks": "error",
     "react/exhaustive-deps": "warn"
   },
